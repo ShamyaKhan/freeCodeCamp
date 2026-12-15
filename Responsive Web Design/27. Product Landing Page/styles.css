@@ -1,0 +1,72 @@
+header img {
+  width: 300px;
+  margin-left: 50px;
+}
+
+header {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nav-bar {
+  margin-right: 50px;
+  top: 20px;
+}
+
+#nav-bar a {
+  margin: 0 20px;
+  text-decoration: none;
+}
+
+main h2 {
+  margin-top: 100px;
+  text-align: center;
+}
+
+#features {
+  margin-top: 20px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.logo {
+  background: linear-gradient(to right, magenta, cyan);
+  color: white;
+  width: 80px;
+  height: 50px;
+  font-size: larger;
+  border-radius: 8px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.item {
+  grid-column: 2 / span 3;
+}
+
+#form {
+  text-align: center;
+}
+
+#form input {
+  display: block;
+  margin: 20px auto;
+}
+
+#how-it-works {
+  width: 500px;
+  margin: 20px auto;
+}
+
+@media only screen and (max-width: 600px) {
+  #features {
+    grid-template-columns: 1fr 1fr;
+  }
+}

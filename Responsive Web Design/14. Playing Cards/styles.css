@@ -1,0 +1,37 @@
+body {
+  background-color: aquamarine;
+}
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+.left {
+  display: flex;
+  align-self: flex-start;
+}
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+
+.right {
+  display: flex;
+  align-self: flex-end;
+}
