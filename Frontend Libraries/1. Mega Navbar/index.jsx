@@ -1,10 +1,6 @@
 export const Navbar = () => {
   const [isOpen, setIsOpen] = React.useState(false);
 
-  const toggleSubMenu = () => {
-    setIsOpen(!isOpen);
-  };
-
   return (
     <nav className="navbar">
       <ul>
@@ -16,13 +12,13 @@ export const Navbar = () => {
         </li>
         <li className="nav-item">
           <button
-            aria-expanded={`${isOpen ? "true" : "false"}`}
-            onClick={toggleSubMenu}
+            aria-expanded={isOpen ? "true" : "false"}
+            onClick={() => setIsOpen(!isOpen)}
           >
             Apps
           </button>
           <ul
-            className={`sub-menu ${isOpen && "sub-menu--open"}`}
+            className={isOpen ? "sub-menu sub-menu--open" : "sub-menu"}
             aria-label="Apps"
           >
             <li>
